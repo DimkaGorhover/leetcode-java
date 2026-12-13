@@ -79,7 +79,9 @@ public @interface LeetCode {
 
         QUICK_SELECT("Quick Select"),
         DATA_STREAM("Data Stream"),
-        SIMULATION("Simulation");
+        SIMULATION("Simulation"),
+        COUNTING("Counting"),
+        ITERATOR("Iterator");
 
         public final String name;
 
