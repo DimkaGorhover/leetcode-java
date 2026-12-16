@@ -1,0 +1,6 @@
+#:schema https://mise.en.dev/schema/mise.json
+[settings]
+minimum_release_age = "7d"
+
+[shell_alias]
+mvn = "{{config_root}}/mvnw"
