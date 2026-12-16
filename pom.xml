@@ -9,18 +9,21 @@
     <version>1.0-SNAPSHOT</version>
 
     <properties>
-        <java.version>8</java.version>
+        <!--
+        ./mvnw versions:update-properties
+        -->
+        <java.version>25</java.version>
         <maven.compiler.source>${java.version}</maven.compiler.source>
         <maven.compiler.target>${java.version}</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <maven-surefire-plugin.version>2.22.2</maven-surefire-plugin.version>
+        <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
         <junit5.config.properties>
             junit.jupiter.execution.parallel.enabled=true
             junit.jupiter.execution.parallel.mode.default=concurrent
             junit.jupiter.execution.parallel.config.strategy=dynamic
         </junit5.config.properties>
-        <assertj.version>3.24.2</assertj.version>
-        <junit.version>5.9.2</junit.version>
+        <assertj.version>3.27.7</assertj.version>
+        <junit.version>6.1.3</junit.version>
     </properties>
 
     <dependencyManagement>
@@ -36,23 +39,26 @@
     </dependencyManagement>
 
     <dependencies>
+        <!--
+        mvn versions:use-latest-releases
+        -->
         <dependency>
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
-            <version>1.18.24</version>
+            <version>1.18.48</version>
             <scope>provided</scope>
         </dependency>
 
         <dependency>
             <groupId>com.google.guava</groupId>
             <artifactId>guava</artifactId>
-            <version>31.1-jre</version>
+            <version>33.8.0-jre</version>
             <scope>test</scope>
         </dependency>
         <dependency>
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
-            <version>1.18.24</version>
+            <version>1.18.48</version>
             <scope>test</scope>
         </dependency>
         <dependency>
@@ -84,7 +90,6 @@
     </dependencies>
 
     <build>
-        <directory>/Volumes/RAMDisk/leetcode-java-target</directory>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
