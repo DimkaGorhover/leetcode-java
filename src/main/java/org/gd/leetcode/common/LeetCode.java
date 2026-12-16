@@ -59,7 +59,7 @@ public @interface LeetCode {
         RECURSION("Recursion"),
         QUEUE("Queue"),
         /**
-         * https://www.geeksforgeeks.org/segment-tree-set-1-sum-of-given-range/
+         * <a href="https://www.geeksforgeeks.org/segment-tree-set-1-sum-of-given-range/">Range Sum Queries with Update</a>
          *
          * @see org.gd.common.SegmentTree
          */
@@ -76,12 +76,13 @@ public @interface LeetCode {
         RESERVOIR_SAMPLING("Reservoir Sampling"),
         MEMOIZATION("Memoization"),
         ENUMERATION("Enumeration"),
-
+        STAFF("Staff"),
         QUICK_SELECT("Quick Select"),
         DATA_STREAM("Data Stream"),
         SIMULATION("Simulation"),
         COUNTING("Counting"),
-        ITERATOR("Iterator");
+        ITERATOR("Iterator"),
+        CARTESIAN_TREE("Cartesian Tree");
 
         public final String name;
 
