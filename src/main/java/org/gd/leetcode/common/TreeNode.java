@@ -5,7 +5,7 @@ import java.util.*;
 import static java.util.Objects.requireNonNull;
 
 /**
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-23
  */
 public class TreeNode {
@@ -13,6 +13,10 @@ public class TreeNode {
     public int val;
     public TreeNode left;
     public TreeNode right;
+
+    public TreeNode() {
+        this(0);
+    }
 
     public TreeNode(int val) {
         this(val, null, null);
@@ -155,6 +159,56 @@ public class TreeNode {
         return result;
     }
 
+    public void prettyPrint() {
+        System.out.print(toVerticalString());
+    }
+
+    public String toVerticalString() {
+        List<StringBuilder> rows = new ArrayList<>();
+        toVerticalString(rows, this, 0, 0, false);
+        StringBuilder sb = new StringBuilder();
+        for (StringBuilder row : rows)
+            if (row.length() > 0)
+                sb.append(row).append('\n');
+        return sb.toString();
+    }
+
+    /**
+     * In-order traversal, so every row is only ever appended to from left to right.
+     * Even rows hold values, odd rows hold the links to the next level.
+     *
+     * @return first free column after the subtree
+     */
+    private static int toVerticalString(List<StringBuilder> rows, TreeNode node, int level, int column, boolean right) {
+        if (node == null)
+            return column;
+
+        while (rows.size() < 2 * level + 2)
+            rows.add(new StringBuilder());
+
+        column = toVerticalString(rows, node.left, level + 1, column, false);
+
+        String value = String.valueOf(node.val);
+        int center = column + value.length() / 2;
+        pad(rows.get(2 * level), ' ', column).append(value);
+
+        if (level > 0)
+            pad(rows.get(2 * level - 1), right ? '─' : ' ', center).append(right ? '┐' : '┌');
+
+        if (node.left != null)
+            pad(rows.get(2 * level + 1), '─', center).append(node.right != null ? '┴' : '┘');
+        else if (node.right != null)
+            pad(rows.get(2 * level + 1), ' ', center).append('└');
+
+        return toVerticalString(rows, node.right, level + 1, column + value.length() + 1, true);
+    }
+
+    private static StringBuilder pad(StringBuilder sb, char c, int length) {
+        while (sb.length() < length)
+            sb.append(c);
+        return sb;
+    }
+
     public String toTreeString() {
         StringBuilder sb = new StringBuilder();
         toTreeString(sb, this, 0);
@@ -193,15 +247,23 @@ public class TreeNode {
 
         Builder left(TreeNode node);
 
-        default Builder left(Builder node) { return left(node.build()); }
+        default Builder left(Builder node) {
+            return left(node.build());
+        }
 
-        default Builder left(int val) { return left(TreeNode.of(val)); }
+        default Builder left(int val) {
+            return left(TreeNode.of(val));
+        }
 
         Builder right(TreeNode node);
 
-        default Builder right(Builder node) { return right(node.build()); }
+        default Builder right(Builder node) {
+            return right(node.build());
+        }
 
-        default Builder right(int val) { return right(TreeNode.of(val)); }
+        default Builder right(int val) {
+            return right(TreeNode.of(val));
+        }
 
         TreeNode build();
     }
