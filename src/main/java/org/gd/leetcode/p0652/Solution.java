@@ -27,7 +27,7 @@ import java.util.List;
 )
 class Solution {
 
-    private final HashMap<String, Integer> hashes = new HashMap<>();
+    private final HashMap<HashKey, Integer> hashes = new HashMap<>();
     private final HashMap<Integer, Integer> counts = new HashMap<>();
     private final ArrayList<TreeNode> results = new ArrayList<>();
     private int hashSeed = 1;
@@ -47,7 +47,7 @@ class Solution {
         }
         int left = traverse(node.left);
         int right = traverse(node.right);
-        int hash = hashFor("(" + left + ")^(" + node.val + ")^(" + right + ")");
+        int hash = hashFor(new HashKey(left, node.val, right));
         var count = counts.compute(hash, (_, prev) -> prev == null ? 1 : prev + 1);
         if (count == 2) {
             results.add(node);
@@ -55,7 +55,10 @@ class Solution {
         return hash;
     }
 
-    private int hashFor(String str) {
-        return hashes.compute(str, (_, hash) -> hash == null ? ++hashSeed : hash);
+    private int hashFor(HashKey hashKey) {
+        return hashes.computeIfAbsent(hashKey, _ -> ++hashSeed);
+    }
+
+    record HashKey(int left, int val, int right) {
     }
 }
