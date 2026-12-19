@@ -1,6 +1,5 @@
 package org.gd.leetcode.p0307;
 
-import lombok.var;
 import org.gd.leetcode.common.SegmentTree;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Timeout;

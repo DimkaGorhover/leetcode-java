@@ -1,6 +1,5 @@
 package org.gd.leetcode.p0102;
 
-import lombok.var;
 import org.gd.leetcode.common.TreeNode;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.params.ParameterizedTest;

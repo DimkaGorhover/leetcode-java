@@ -1,6 +1,5 @@
 package org.gd.leetcode.p0239;
 
-import lombok.var;
 import org.gd.leetcode.common.IOUtils;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Timeout;

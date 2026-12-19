@@ -1,6 +1,5 @@
 package org.gd.leetcode.common;
 
-import lombok.var;
 import org.opentest4j.AssertionFailedError;
 
 import java.util.Arrays;

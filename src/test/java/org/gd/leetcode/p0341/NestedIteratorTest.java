@@ -1,6 +1,5 @@
 package org.gd.leetcode.p0341;
 
-import lombok.var;
 import org.gd.leetcode.common.CollectionUtils;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;

@@ -2,7 +2,6 @@ package org.gd.leetcode.common;
 
 import lombok.NonNull;
 import lombok.experimental.UtilityClass;
-import lombok.var;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;

@@ -1,7 +1,6 @@
 package org.gd.leetcode.common;
 
 import lombok.experimental.UtilityClass;
-import lombok.var;
 
 import java.util.ArrayList;
 import java.util.Arrays;

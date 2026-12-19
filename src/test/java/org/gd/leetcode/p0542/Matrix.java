@@ -1,6 +1,5 @@
 package org.gd.leetcode.p0542;
 
-import lombok.var;
 import org.gd.leetcode.common.CollectionUtils;
 
 import java.util.ArrayList;
