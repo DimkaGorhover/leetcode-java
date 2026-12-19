@@ -1,9 +1,11 @@
 package org.gd.leetcode.common;
 
 import lombok.var;
+import org.opentest4j.AssertionFailedError;
 
 import java.util.Arrays;
 import java.util.Comparator;
+import java.util.Objects;
 import java.util.concurrent.ThreadLocalRandom;
 
 /**
@@ -205,6 +207,41 @@ public final class ArrayUtils {
             sb.append(',').append(' ').append(arr[i]);
         }
         return sb.append(']').toString();
+    }
+
+    /**
+     * Deep equality assertion for nested arrays, fails with a row-by-row diff:
+     * {@code -} is the expected row, {@code +} is the actual one.
+     */
+    public static void assertDeepEquals(Object[] expected, Object[] actual) {
+        if (!Arrays.deepEquals(expected, actual))
+            throw new AssertionFailedError(
+                    "arrays differ (- expected, + actual):\n" + diff(expected, actual),
+                    Arrays.deepToString(expected),
+                    Arrays.deepToString(actual));
+    }
+
+    static String diff(Object[] expected, Object[] actual) {
+        if (expected == null || actual == null)
+            return "- " + Arrays.deepToString(expected) + "\n+ " + Arrays.deepToString(actual) + '\n';
+
+        var sb = new StringBuilder();
+        for (int i = 0; i < Math.max(expected.length, actual.length); i++) {
+            boolean hasExpected = i < expected.length, hasActual = i < actual.length;
+            if (hasExpected && hasActual && Objects.deepEquals(expected[i], actual[i])) {
+                sb.append("  ").append(rowToString(expected[i])).append('\n');
+                continue;
+            }
+            if (hasExpected) sb.append("- ").append(rowToString(expected[i])).append('\n');
+            if (hasActual) sb.append("+ ").append(rowToString(actual[i])).append('\n');
+        }
+        return sb.toString();
+    }
+
+    private static String rowToString(Object row) {
+        // deepToString only accepts Object[], so wrap the row and strip the outer brackets
+        String s = Arrays.deepToString(new Object[]{row});
+        return s.substring(1, s.length() - 1);
     }
 
     private static void swap(byte[] arr, int i, int j) {

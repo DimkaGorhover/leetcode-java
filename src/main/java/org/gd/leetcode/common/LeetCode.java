@@ -82,7 +82,8 @@ public @interface LeetCode {
         SIMULATION("Simulation"),
         COUNTING("Counting"),
         ITERATOR("Iterator"),
-        CARTESIAN_TREE("Cartesian Tree");
+        CARTESIAN_TREE("Cartesian Tree"),
+        MATRIX("Matrix");
 
         public final String name;
 
