@@ -5,7 +5,7 @@ import org.gd.leetcode.common.LeetCode;
 /**
  * https://leetcode.com/problems/longest-common-prefix/
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-21
  */
 @LeetCode(

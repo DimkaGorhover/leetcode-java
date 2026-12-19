@@ -5,7 +5,7 @@ import org.gd.leetcode.common.LeetCode;
 /**
  * https://leetcode.com/problems/add-binary/
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-22
  */
 @LeetCode(name = "Add Binary", state = LeetCode.State.DONE, difficulty = LeetCode.Level.EASY, tags = {LeetCode.Tags.MATH, LeetCode.Tags.STRING})

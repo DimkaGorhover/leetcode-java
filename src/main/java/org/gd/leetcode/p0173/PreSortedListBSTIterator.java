@@ -6,7 +6,7 @@ import java.util.ArrayList;
 import java.util.NoSuchElementException;
 
 /**
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-29
  */
 class PreSortedListBSTIterator extends BSTIterator {

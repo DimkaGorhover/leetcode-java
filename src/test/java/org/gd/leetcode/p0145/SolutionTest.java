@@ -17,7 +17,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 /**
  * Test for {@link Solution};
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @see org.gd.leetcode.p0144.SolutionTest
  * @since 2018-10-23
  */

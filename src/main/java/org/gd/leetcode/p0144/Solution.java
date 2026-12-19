@@ -11,7 +11,7 @@ import java.util.List;
 /**
  * https://leetcode.com/problems/binary-tree-preorder-traversal
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-23
  */
 @LeetCode(

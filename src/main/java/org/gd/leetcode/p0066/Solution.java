@@ -5,7 +5,7 @@ import org.gd.leetcode.common.LeetCode;
 /**
  * https://leetcode.com/problems/plus-one/
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @see org.gd.leetcode.p0989.Solution
  * @since 2018-10-22
  */

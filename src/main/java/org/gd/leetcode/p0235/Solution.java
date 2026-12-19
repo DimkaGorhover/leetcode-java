@@ -9,7 +9,7 @@ import org.gd.leetcode.common.TreeNode;
  *
  * https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/discuss/64963/3-lines-with-O(1)-space-1-Liners-Alternatives
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @see org.gd.leetcode.p0236.Solution
  * @see org.gd.hackerrank.other.tree.LowestCommonAncestor
  * @since 2018-10-17

@@ -12,7 +12,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Test for {@link Solution};
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @see org.gd.leetcode.p0016.SolutionTest
  * @since 2018-11-02
  */

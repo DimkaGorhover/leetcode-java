@@ -11,7 +11,7 @@ import java.util.List;
 /**
  * https://leetcode.com/problems/binary-tree-postorder-traversal/
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @see org.gd.leetcode.p0144.Solution
  * @since 2018-10-23
  */

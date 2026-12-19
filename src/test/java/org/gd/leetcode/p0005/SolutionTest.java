@@ -15,7 +15,7 @@ import static org.gd.leetcode.common.CollectionUtils.setOf;
 /**
  * Test for {@link Solution};
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-16
  */
 class SolutionTest {

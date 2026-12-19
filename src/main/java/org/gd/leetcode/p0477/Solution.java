@@ -5,7 +5,7 @@ import org.gd.leetcode.common.LeetCode;
 /**
  * https://leetcode.com/problems/total-hamming-distance/
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @see org.gd.leetcode.p0191.Solution
  * @see org.gd.leetcode.p0461.Solution
  * @see org.gd.leetcode.p0693.Solution

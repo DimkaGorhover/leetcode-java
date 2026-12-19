@@ -14,7 +14,7 @@ import static java.util.Objects.requireNonNull;
 import static org.junit.jupiter.api.Assertions.assertSame;
 
 /**
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-18
  */
 @DisplayName("LeetCode #876: Middle of the Linked List")

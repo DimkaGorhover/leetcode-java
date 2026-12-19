@@ -16,7 +16,7 @@ import java.util.stream.Stream;
  *
  * TODO: add test case https://leetcode.com/submissions/detail/185071294/
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-24
  */
 class SolutionTest {

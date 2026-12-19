@@ -11,7 +11,7 @@ import java.util.stream.Stream;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 /**
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-18
  */
 class SolutionTest {

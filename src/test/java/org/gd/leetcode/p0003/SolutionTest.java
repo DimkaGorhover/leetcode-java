@@ -12,7 +12,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 /**
  * Test for {@link Solution};
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-16
  */
 @DisplayName("LeetCode #3: longest substring without repeating characters")

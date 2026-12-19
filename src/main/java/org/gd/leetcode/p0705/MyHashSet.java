@@ -3,7 +3,7 @@ package org.gd.leetcode.p0705;
 /**
  * https://leetcode.com/problems/design-hashset/
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-18
  */
 public class MyHashSet {

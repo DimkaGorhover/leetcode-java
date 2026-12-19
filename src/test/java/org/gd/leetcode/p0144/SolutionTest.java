@@ -17,7 +17,7 @@ import static org.junit.jupiter.params.provider.Arguments.arguments;
 /**
  * Test for {@link Solution}
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-23
  */
 @DisplayName("LeetCode #144: Binary Tree Preorder Traversal")

@@ -13,7 +13,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.params.provider.Arguments.arguments;
 
 /**
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-22
  */
 class SolutionTest {

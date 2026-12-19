@@ -16,7 +16,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Test for {@link Solution};
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-16
  */
 @DisplayName("LeetCode #2: Add Two Numbers")

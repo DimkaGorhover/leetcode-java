@@ -3,7 +3,7 @@ package org.gd.leetcode.p0034;
 /**
  * https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @see java.util.Arrays#binarySearch0(int[], int, int, int)
  * @since 2018-10-20
  */

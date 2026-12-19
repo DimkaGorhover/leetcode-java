@@ -10,7 +10,7 @@ import org.gd.leetcode.common.ListNode;
  *
  * You may not modify the values in the list's nodes, only nodes itself may be changed.
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-18
  */
 @LeetCode(difficulty = LeetCode.Level.MEDIUM, tags = LeetCode.Tags.LINKED_LIST)

@@ -5,7 +5,7 @@ import org.gd.leetcode.common.LeetCode;
 /**
  * https://leetcode.com/problems/contains-duplicate/
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-11-01
  */
 @LeetCode(

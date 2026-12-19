@@ -3,7 +3,7 @@ package org.gd.leetcode.p0027;
 /**
  * https://leetcode.com/problems/remove-element/
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-22
  */
 class Solution {

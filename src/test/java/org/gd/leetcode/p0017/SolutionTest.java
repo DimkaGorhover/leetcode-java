@@ -12,7 +12,7 @@ import java.util.stream.Stream;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /**
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @see Solution
  * @since 2018-10-25
  */

@@ -14,7 +14,7 @@ import static org.junit.jupiter.params.provider.Arguments.arguments;
 /**
  * Test for {@link Solution};
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-21
  */
 @DisplayName("LeetCode #82: Remove Duplicates from Sorted List II")

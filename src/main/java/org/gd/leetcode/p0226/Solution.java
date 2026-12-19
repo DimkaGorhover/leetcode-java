@@ -6,7 +6,7 @@ import org.gd.leetcode.common.TreeNode;
 /**
  * https://leetcode.com/problems/invert-binary-tree/
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-22
  */
 @LeetCode(

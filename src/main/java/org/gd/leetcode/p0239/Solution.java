@@ -5,7 +5,7 @@ import org.gd.leetcode.common.LeetCode;
 /**
  * https://leetcode.com/problems/sliding-window-maximum/
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @see org.gd.leetcode.p0155.MinStack
  * @see org.gd.leetcode.p0155.LinkedMinStack
  * @since 2018-11-02

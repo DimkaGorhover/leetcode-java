@@ -18,7 +18,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 /**
  * Test for {@link Solution};
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-11-02
  */
 @Timeout(value = 200, unit = TimeUnit.MILLISECONDS)

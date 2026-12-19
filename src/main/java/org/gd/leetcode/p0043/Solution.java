@@ -9,7 +9,7 @@ import java.util.Arrays;
  *
  * http://math-prosto.ru/?page=pages/action-in-column/multi-in-column.php
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-22
  */
 @LeetCode(

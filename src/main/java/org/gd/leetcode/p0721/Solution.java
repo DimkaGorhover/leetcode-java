@@ -5,7 +5,7 @@ import java.util.*;
 /**
  * TODO: https://leetcode.com/problems/accounts-merge/
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-23
  */
 class Solution {

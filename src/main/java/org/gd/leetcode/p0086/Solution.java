@@ -6,7 +6,7 @@ import org.gd.leetcode.common.ListNode;
 /**
  * https://leetcode.com/problems/partition-list/
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-23
  */
 @LeetCode(

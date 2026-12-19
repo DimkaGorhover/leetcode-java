@@ -22,7 +22,7 @@ import static java.util.Collections.unmodifiableList;
 import static java.util.Objects.requireNonNull;
 
 /**
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @see Arrays
  * @see Collections
  * @since 2018-11-02

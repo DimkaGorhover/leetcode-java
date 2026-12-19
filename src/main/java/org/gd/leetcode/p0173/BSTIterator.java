@@ -12,7 +12,7 @@ import java.util.NoSuchElementException;
  *
  * TODO: implement lazy iterator
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-29
  */
 @LeetCode(

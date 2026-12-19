@@ -39,7 +39,7 @@ import java.util.HashMap;
  * 1 <= A[0] < A[1] < ... < A[A.length - 1] <= 10^9
  * (The time limit has been reduced by 50% for submissions in Java, C, and C++.)
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-11-04
  */
 // @formatter:on

@@ -18,7 +18,7 @@ import java.util.*;
  *
  * </code></pre>
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @since 2018-10-23
  */
 @LeetCode(difficulty = LeetCode.Level.MEDIUM, tags = {LeetCode.Tags.STRING, LeetCode.Tags.BACKTRACKING})

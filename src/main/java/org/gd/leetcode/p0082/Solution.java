@@ -6,7 +6,7 @@ import org.gd.leetcode.common.ListNode;
 /**
  * https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/
  *
- * @author Gorkhover D.
+ * @author Horkhover D.
  * @see org.gd.leetcode.p0083.Solution
  * @since 2018-10-21
  */
